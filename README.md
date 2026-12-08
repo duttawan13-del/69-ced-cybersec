@@ -1,4 +1,4 @@
-```text
+
 ================================
             ABOUT ME
 ================================
@@ -6,7 +6,7 @@
   NICKNAME    KLA
   STUDENT ID  6702041610088
 ================================
-```
+
 
 ### 🎮 Hobbies
 Playing video games and basketball
