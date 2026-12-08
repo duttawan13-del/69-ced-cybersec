@@ -1,11 +1,18 @@
-Name 		: DUTTAWAN PONSENA
+```text
+================================
+            ABOUT ME
+================================
+  NAME        DUTTAWAN PONSENA
+  NICKNAME    KLA
+  STUDENT ID  6702041610088
+================================
+```
 
-Nickname 	: KLA
- 
-ID 		: 6702041610088
+### 🎮 Hobbies
+Playing video games and basketball
 
-Hobbies		: Playing video games, playing basketball
+### 🖥️ Interests
+Computer hardware systems
 
-Interests 	: Computer hardware systems
-
-Expectations for this course : I hope to learn more about computer security and how to enter data safely.
+### 🔐 Course Expectations
+> I hope to learn more about computer security and how to enter data safely.
