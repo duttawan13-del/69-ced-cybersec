@@ -1,12 +1,12 @@
+### About Me
 
-================================
-            ABOUT ME
-================================
-  NAME        DUTTAWAN PONSENA
-  NICKNAME    KLA
-  STUDENT ID  6702041610088
-================================
+**Name** DUTTAWAN PONSENA
 
+**Nickname** KLA
+
+**Student ID** 6702041610088
+
+---
 
 ### 🎮 Hobbies
 Playing video games and basketball
